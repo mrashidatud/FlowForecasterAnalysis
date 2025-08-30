@@ -1,0 +1,67 @@
+{
+  "ALL.chr1.250000.vcf": [
+    "individuals__fanout1",
+    "individuals__fanout2",
+    "individuals__fanout3",
+    "individuals__fanout4"
+  ],
+  "ALL.chr1.annotation.vcf": [
+    "sifting"
+  ],
+  "sifting": [
+    "sifted.SIFT.chr1.txt"
+  ],
+  "sifted.SIFT.chr1.txt": [
+    "mutation_overlap__fanout1",
+    "mutation_overlap__fanout2",
+    "frequency__fanout1",
+    "frequency__fanout2"
+  ],
+  "individuals_merge": [
+    "chr1n.tar.gz"
+  ],
+  "chr1n.tar.gz": [
+    "mutation_overlap__fanout2",
+    "frequency__fanout2",
+    "mutation_overlap__fanout1",
+    "frequency__fanout1"
+  ],
+  "chr1-.txt.tar.gz": [],
+  "chr1-.txt-freq.tar.gz": [],
+  "individuals__fanout1": [
+    "chr1n-.tar.gz__fanin1"
+  ],
+  "individuals__fanout2": [
+    "chr1n-.tar.gz__fanin2"
+  ],
+  "individuals__fanout3": [
+    "chr1n-.tar.gz__fanin3"
+  ],
+  "individuals__fanout4": [
+    "chr1n-.tar.gz__fanin4"
+  ],
+  "chr1n-.tar.gz__fanin1": [
+    "individuals_merge"
+  ],
+  "chr1n-.tar.gz__fanin2": [
+    "individuals_merge"
+  ],
+  "chr1n-.tar.gz__fanin3": [
+    "individuals_merge"
+  ],
+  "chr1n-.tar.gz__fanin4": [
+    "individuals_merge"
+  ],
+  "mutation_overlap__fanout1": [
+    "chr1-.txt.tar.gz"
+  ],
+  "mutation_overlap__fanout2": [
+    "chr1-.txt.tar.gz"
+  ],
+  "frequency__fanout1": [
+    "chr1-.txt-freq.tar.gz"
+  ],
+  "frequency__fanout2": [
+    "chr1-.txt-freq.tar.gz"
+  ]
+}

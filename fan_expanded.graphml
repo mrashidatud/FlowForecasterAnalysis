@@ -1,0 +1,548 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d16" for="edge" attr.name="access_size_pattern" attr.type="string"/>
+<key id="d15" for="edge" attr.name="volume_pattern" attr.type="string"/>
+<key id="d14" for="edge" attr.name="volume_factors" attr.type="string"/>
+<key id="d13" for="edge" attr.name="observed_access_sizes" attr.type="string"/>
+<key id="d12" for="edge" attr.name="observed_volumes" attr.type="string"/>
+<key id="d11" for="edge" attr.name="scaling_type" attr.type="string"/>
+<key id="d10" for="edge" attr.name="rule_confidence" attr.type="string"/>
+<key id="d9" for="edge" attr.name="rule_name" attr.type="string"/>
+<key id="d8" for="edge" attr.name="rule_id" attr.type="string"/>
+<key id="d7" for="edge" attr.name="rule" attr.type="string"/>
+<key id="d6" for="edge" attr.name="access_size" attr.type="string"/>
+<key id="d5" for="edge" attr.name="data_volume" attr.type="string"/>
+<key id="d4" for="edge" attr.name="num_destinations" attr.type="string"/>
+<key id="d3" for="edge" attr.name="num_sources" attr.type="string"/>
+<key id="d2" for="edge" attr.name="type" attr.type="string"/>
+<key id="d1" for="node" attr.name="size" attr.type="string"/>
+<key id="d0" for="node" attr.name="type" attr.type="string"/>
+<graph edgedefault="directed"><node id="ALL.chr1.250000.vcf">
+  <data key="d0">file</data>
+  <data key="d1">[[np.float64(3.0), np.float64(3.0), np.float64(5.0)], [np.float64(6.0), np.float64(7.0), np.float64(6.0)]]</data>
+</node>
+<node id="ALL.chr1.annotation.vcf">
+  <data key="d0">file</data>
+  <data key="d1">[[np.float64(9.0), np.float64(1.0), np.float64(3.0)], [np.float64(8.0), np.float64(1.0), np.float64(5.0)]]</data>
+</node>
+<node id="sifting">
+  <data key="d0">task</data>
+</node>
+<node id="sifted.SIFT.chr1.txt">
+  <data key="d0">file</data>
+  <data key="d1">[[np.float64(3.0), np.float64(8.0), np.float64(7.0)], [np.float64(5.0), np.float64(6.0), np.float64(2.0)]]</data>
+</node>
+<node id="individuals_merge">
+  <data key="d0">task</data>
+</node>
+<node id="chr1n.tar.gz">
+  <data key="d0">file</data>
+  <data key="d1">[[np.float64(9.0), np.float64(5.0), np.float64(6.0)], [np.float64(1.0), np.float64(2.0), np.float64(7.0)]]</data>
+</node>
+<node id="chr1-.txt.tar.gz">
+  <data key="d0">file</data>
+  <data key="d1">[[np.float64(3.5), np.float64(2.5), np.float64(6.5)], [np.float64(5.0), np.float64(5.5), np.float64(7.5)]]</data>
+</node>
+<node id="chr1-.txt-freq.tar.gz">
+  <data key="d0">file</data>
+  <data key="d1">[[np.float64(4.5), np.float64(2.0), np.float64(3.5)], [np.float64(4.5), np.float64(5.0), np.float64(5.0)]]</data>
+</node>
+<node id="individuals__fanout1">
+  <data key="d0">task</data>
+</node>
+<node id="individuals__fanout2">
+  <data key="d0">task</data>
+</node>
+<node id="individuals__fanout3">
+  <data key="d0">task</data>
+</node>
+<node id="individuals__fanout4">
+  <data key="d0">task</data>
+</node>
+<node id="chr1n-.tar.gz__fanin1">
+  <data key="d0">file</data>
+  <data key="d1">[[np.float64(5.25), np.float64(1.75), np.float64(3.75)], [np.float64(5.5), np.float64(3.75), np.float64(7.0)]]</data>
+</node>
+<node id="chr1n-.tar.gz__fanin2">
+  <data key="d0">file</data>
+  <data key="d1">[[np.float64(5.25), np.float64(1.75), np.float64(3.75)], [np.float64(5.5), np.float64(3.75), np.float64(7.0)]]</data>
+</node>
+<node id="chr1n-.tar.gz__fanin3">
+  <data key="d0">file</data>
+  <data key="d1">[[np.float64(5.25), np.float64(1.75), np.float64(3.75)], [np.float64(5.5), np.float64(3.75), np.float64(7.0)]]</data>
+</node>
+<node id="chr1n-.tar.gz__fanin4">
+  <data key="d0">file</data>
+  <data key="d1">[[np.float64(5.25), np.float64(1.75), np.float64(3.75)], [np.float64(5.5), np.float64(3.75), np.float64(7.0)]]</data>
+</node>
+<node id="mutation_overlap__fanout1">
+  <data key="d0">task</data>
+</node>
+<node id="mutation_overlap__fanout2">
+  <data key="d0">task</data>
+</node>
+<node id="frequency__fanout1">
+  <data key="d0">task</data>
+</node>
+<node id="frequency__fanout2">
+  <data key="d0">task</data>
+</node>
+<edge source="ALL.chr1.250000.vcf" target="individuals__fanout1">
+  <data key="d2">fan-out</data>
+  <data key="d3">1</data>
+  <data key="d4">[[4, 4, 4], [4, 4, 4]]</data>
+  <data key="d5">[[np.float64(309.5), np.float64(472.0), np.float64(338.0)], [np.float64(505.25), np.float64(648.5), np.float64(354.0)]]</data>
+  <data key="d6">[[np.float64(5.75), np.float64(5.5), np.float64(6.0)], [np.float64(2.25), np.float64(6.75), np.float64(5.75)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[309.5]</data>
+  <data key="d13">[5.75]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 309.5})</data>
+  <data key="d16">('constant', {'value': 5.75})</data>
+</edge>
+<edge source="ALL.chr1.250000.vcf" target="individuals__fanout2">
+  <data key="d2">fan-out</data>
+  <data key="d3">1</data>
+  <data key="d4">[[4, 4, 4], [4, 4, 4]]</data>
+  <data key="d5">[[np.float64(309.5), np.float64(472.0), np.float64(338.0)], [np.float64(505.25), np.float64(648.5), np.float64(354.0)]]</data>
+  <data key="d6">[[np.float64(5.75), np.float64(5.5), np.float64(6.0)], [np.float64(2.25), np.float64(6.75), np.float64(5.75)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[309.5]</data>
+  <data key="d13">[5.75]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 309.5})</data>
+  <data key="d16">('constant', {'value': 5.75})</data>
+</edge>
+<edge source="ALL.chr1.250000.vcf" target="individuals__fanout3">
+  <data key="d2">fan-out</data>
+  <data key="d3">1</data>
+  <data key="d4">[[4, 4, 4], [4, 4, 4]]</data>
+  <data key="d5">[[np.float64(309.5), np.float64(472.0), np.float64(338.0)], [np.float64(505.25), np.float64(648.5), np.float64(354.0)]]</data>
+  <data key="d6">[[np.float64(5.75), np.float64(5.5), np.float64(6.0)], [np.float64(2.25), np.float64(6.75), np.float64(5.75)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[309.5]</data>
+  <data key="d13">[5.75]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 309.5})</data>
+  <data key="d16">('constant', {'value': 5.75})</data>
+</edge>
+<edge source="ALL.chr1.250000.vcf" target="individuals__fanout4">
+  <data key="d2">fan-out</data>
+  <data key="d3">1</data>
+  <data key="d4">[[4, 4, 4], [4, 4, 4]]</data>
+  <data key="d5">[[np.float64(309.5), np.float64(472.0), np.float64(338.0)], [np.float64(505.25), np.float64(648.5), np.float64(354.0)]]</data>
+  <data key="d6">[[np.float64(5.75), np.float64(5.5), np.float64(6.0)], [np.float64(2.25), np.float64(6.75), np.float64(5.75)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[309.5]</data>
+  <data key="d13">[5.75]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 309.5})</data>
+  <data key="d16">('constant', {'value': 5.75})</data>
+</edge>
+<edge source="ALL.chr1.annotation.vcf" target="sifting">
+  <data key="d2">sequential</data>
+  <data key="d3">1</data>
+  <data key="d4">1</data>
+  <data key="d5">[[np.float64(896.0), np.float64(675.0), np.float64(832.0)], [np.float64(48.0), np.float64(921.0), np.float64(854.0)]]</data>
+  <data key="d6">[[np.float64(8.0), np.float64(8.0), np.float64(9.0)], [np.float64(8.0), np.float64(8.0), np.float64(2.0)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[896.0]</data>
+  <data key="d13">[8.0]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 896.0})</data>
+  <data key="d16">('constant', {'value': 8.0})</data>
+</edge>
+<edge source="sifting" target="sifted.SIFT.chr1.txt">
+  <data key="d2">sequential</data>
+  <data key="d3">1</data>
+  <data key="d4">1</data>
+  <data key="d5">[[np.float64(213.0), np.float64(172.0), np.float64(747.0)], [np.float64(723.0), np.float64(969.0), np.float64(443.0)]]</data>
+  <data key="d6">[[np.float64(5.0), np.float64(5.0), np.float64(5.0)], [np.float64(3.0), np.float64(1.0), np.float64(8.0)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[213.0]</data>
+  <data key="d13">[5.0]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 213.0})</data>
+  <data key="d16">('constant', {'value': 5.0})</data>
+</edge>
+<edge source="sifted.SIFT.chr1.txt" target="mutation_overlap__fanout1">
+  <data key="d2">fan-out</data>
+  <data key="d3">1</data>
+  <data key="d4">[[2, 2, 2], [2, 2, 2]]</data>
+  <data key="d5">[[np.float64(715.5), np.float64(831.5), np.float64(654.0)], [np.float64(868.5), np.float64(424.0), np.float64(200.0)]]</data>
+  <data key="d6">[[np.float64(3.5), np.float64(8.0), np.float64(2.5)], [np.float64(2.0), np.float64(5.0), np.float64(5.5)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[715.5]</data>
+  <data key="d13">[3.5]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 715.5})</data>
+  <data key="d16">('constant', {'value': 3.5})</data>
+</edge>
+<edge source="sifted.SIFT.chr1.txt" target="mutation_overlap__fanout2">
+  <data key="d2">fan-out</data>
+  <data key="d3">1</data>
+  <data key="d4">[[2, 2, 2], [2, 2, 2]]</data>
+  <data key="d5">[[np.float64(715.5), np.float64(831.5), np.float64(654.0)], [np.float64(868.5), np.float64(424.0), np.float64(200.0)]]</data>
+  <data key="d6">[[np.float64(3.5), np.float64(8.0), np.float64(2.5)], [np.float64(2.0), np.float64(5.0), np.float64(5.5)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[715.5]</data>
+  <data key="d13">[3.5]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 715.5})</data>
+  <data key="d16">('constant', {'value': 3.5})</data>
+</edge>
+<edge source="sifted.SIFT.chr1.txt" target="frequency__fanout1">
+  <data key="d2">fan-out</data>
+  <data key="d3">1</data>
+  <data key="d4">[[2, 2, 2], [2, 2, 2]]</data>
+  <data key="d5">[[np.float64(641.0), np.float64(615.0), np.float64(510.5)], [np.float64(784.5), np.float64(769.0), np.float64(652.5)]]</data>
+  <data key="d6">[[np.float64(2.5), np.float64(6.0), np.float64(5.5)], [np.float64(4.5), np.float64(6.5), np.float64(9.0)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[641.0]</data>
+  <data key="d13">[2.5]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 641.0})</data>
+  <data key="d16">('constant', {'value': 2.5})</data>
+</edge>
+<edge source="sifted.SIFT.chr1.txt" target="frequency__fanout2">
+  <data key="d2">fan-out</data>
+  <data key="d3">1</data>
+  <data key="d4">[[2, 2, 2], [2, 2, 2]]</data>
+  <data key="d5">[[np.float64(641.0), np.float64(615.0), np.float64(510.5)], [np.float64(784.5), np.float64(769.0), np.float64(652.5)]]</data>
+  <data key="d6">[[np.float64(2.5), np.float64(6.0), np.float64(5.5)], [np.float64(4.5), np.float64(6.5), np.float64(9.0)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[641.0]</data>
+  <data key="d13">[2.5]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 641.0})</data>
+  <data key="d16">('constant', {'value': 2.5})</data>
+</edge>
+<edge source="individuals_merge" target="chr1n.tar.gz">
+  <data key="d2">sequential</data>
+  <data key="d3">1</data>
+  <data key="d4">1</data>
+  <data key="d5">[[np.float64(802.0), np.float64(598.0), np.float64(304.0)], [np.float64(665.0), np.float64(241.0), np.float64(720.0)]]</data>
+  <data key="d6">[[np.float64(3.0), np.float64(6.0), np.float64(1.0)], [np.float64(3.0), np.float64(2.0), np.float64(4.0)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[802.0]</data>
+  <data key="d13">[3.0]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 802.0})</data>
+  <data key="d16">('constant', {'value': 3.0})</data>
+</edge>
+<edge source="chr1n.tar.gz" target="mutation_overlap__fanout2">
+  <data key="d2">fan-out</data>
+  <data key="d3">1</data>
+  <data key="d4">[[2, 2, 2], [2, 2, 2]]</data>
+  <data key="d5">[[np.float64(172.5), np.float64(489.0), np.float64(394.5)], [np.float64(616.5), np.float64(543.5), np.float64(850.5)]]</data>
+  <data key="d6">[[np.float64(5.0), np.float64(5.5), np.float64(7.5)], [np.float64(4.0), np.float64(4.0), np.float64(5.0)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[172.5]</data>
+  <data key="d13">[5.0]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 172.5})</data>
+  <data key="d16">('constant', {'value': 5.0})</data>
+</edge>
+<edge source="chr1n.tar.gz" target="frequency__fanout2">
+  <data key="d2">fan-out</data>
+  <data key="d3">1</data>
+  <data key="d4">[[2, 2, 2], [2, 2, 2]]</data>
+  <data key="d5">[[np.float64(348.0), np.float64(704.5), np.float64(521.0)], [np.float64(579.0), np.float64(597.0), np.float64(682.5)]]</data>
+  <data key="d6">[[np.float64(9.0), np.float64(7.5), np.float64(6.0)], [np.float64(5.0), np.float64(1.0), np.float64(4.0)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[348.0]</data>
+  <data key="d13">[9.0]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 348.0})</data>
+  <data key="d16">('constant', {'value': 9.0})</data>
+</edge>
+<edge source="chr1n.tar.gz" target="mutation_overlap__fanout1">
+  <data key="d2">fan-out</data>
+  <data key="d3">1</data>
+  <data key="d4">[[2, 2, 2], [2, 2, 2]]</data>
+  <data key="d5">[[np.float64(172.5), np.float64(489.0), np.float64(394.5)], [np.float64(616.5), np.float64(543.5), np.float64(850.5)]]</data>
+  <data key="d6">[[np.float64(5.0), np.float64(5.5), np.float64(7.5)], [np.float64(4.0), np.float64(4.0), np.float64(5.0)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[172.5]</data>
+  <data key="d13">[5.0]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 172.5})</data>
+  <data key="d16">('constant', {'value': 5.0})</data>
+</edge>
+<edge source="chr1n.tar.gz" target="frequency__fanout1">
+  <data key="d2">fan-out</data>
+  <data key="d3">1</data>
+  <data key="d4">[[2, 2, 2], [2, 2, 2]]</data>
+  <data key="d5">[[np.float64(348.0), np.float64(704.5), np.float64(521.0)], [np.float64(579.0), np.float64(597.0), np.float64(682.5)]]</data>
+  <data key="d6">[[np.float64(9.0), np.float64(7.5), np.float64(6.0)], [np.float64(5.0), np.float64(1.0), np.float64(4.0)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[348.0]</data>
+  <data key="d13">[9.0]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 348.0})</data>
+  <data key="d16">('constant', {'value': 9.0})</data>
+</edge>
+<edge source="individuals__fanout1" target="chr1n-.tar.gz__fanin1">
+  <data key="d2">sequential</data>
+  <data key="d3">1</data>
+  <data key="d4">1</data>
+  <data key="d5">[[np.float64(590.25), np.float64(441.5), np.float64(730.25)], [np.float64(317.25), np.float64(749.0), np.float64(609.5)]]</data>
+  <data key="d6">[[np.float64(5.0), np.float64(5.75), np.float64(5.0)], [np.float64(5.25), np.float64(4.75), np.float64(6.25)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[590.25]</data>
+  <data key="d13">[5.0]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 590.25})</data>
+  <data key="d16">('constant', {'value': 5.0})</data>
+</edge>
+<edge source="individuals__fanout2" target="chr1n-.tar.gz__fanin2">
+  <data key="d2">sequential</data>
+  <data key="d3">1</data>
+  <data key="d4">1</data>
+  <data key="d5">[[np.float64(590.25), np.float64(441.5), np.float64(730.25)], [np.float64(317.25), np.float64(749.0), np.float64(609.5)]]</data>
+  <data key="d6">[[np.float64(5.0), np.float64(5.75), np.float64(5.0)], [np.float64(5.25), np.float64(4.75), np.float64(6.25)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[590.25]</data>
+  <data key="d13">[5.0]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 590.25})</data>
+  <data key="d16">('constant', {'value': 5.0})</data>
+</edge>
+<edge source="individuals__fanout3" target="chr1n-.tar.gz__fanin3">
+  <data key="d2">sequential</data>
+  <data key="d3">1</data>
+  <data key="d4">1</data>
+  <data key="d5">[[np.float64(590.25), np.float64(441.5), np.float64(730.25)], [np.float64(317.25), np.float64(749.0), np.float64(609.5)]]</data>
+  <data key="d6">[[np.float64(5.0), np.float64(5.75), np.float64(5.0)], [np.float64(5.25), np.float64(4.75), np.float64(6.25)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[590.25]</data>
+  <data key="d13">[5.0]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 590.25})</data>
+  <data key="d16">('constant', {'value': 5.0})</data>
+</edge>
+<edge source="individuals__fanout4" target="chr1n-.tar.gz__fanin4">
+  <data key="d2">sequential</data>
+  <data key="d3">1</data>
+  <data key="d4">1</data>
+  <data key="d5">[[np.float64(590.25), np.float64(441.5), np.float64(730.25)], [np.float64(317.25), np.float64(749.0), np.float64(609.5)]]</data>
+  <data key="d6">[[np.float64(5.0), np.float64(5.75), np.float64(5.0)], [np.float64(5.25), np.float64(4.75), np.float64(6.25)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[590.25]</data>
+  <data key="d13">[5.0]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 590.25})</data>
+  <data key="d16">('constant', {'value': 5.0})</data>
+</edge>
+<edge source="chr1n-.tar.gz__fanin1" target="individuals_merge">
+  <data key="d2">fan-in</data>
+  <data key="d3">[[4, 4, 4], [4, 4, 4]]</data>
+  <data key="d4">1</data>
+  <data key="d5">[[np.float64(534.75), np.float64(445.75), np.float64(326.25)], [np.float64(577.25), np.float64(554.0), np.float64(486.5)]]</data>
+  <data key="d6">[[np.float64(3.75), np.float64(5.75), np.float64(4.75)], [np.float64(7.25), np.float64(4.75), np.float64(5.75)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[534.75]</data>
+  <data key="d13">[3.75]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 534.75})</data>
+  <data key="d16">('constant', {'value': 3.75})</data>
+</edge>
+<edge source="chr1n-.tar.gz__fanin2" target="individuals_merge">
+  <data key="d2">fan-in</data>
+  <data key="d3">[[4, 4, 4], [4, 4, 4]]</data>
+  <data key="d4">1</data>
+  <data key="d5">[[np.float64(534.75), np.float64(445.75), np.float64(326.25)], [np.float64(577.25), np.float64(554.0), np.float64(486.5)]]</data>
+  <data key="d6">[[np.float64(3.75), np.float64(5.75), np.float64(4.75)], [np.float64(7.25), np.float64(4.75), np.float64(5.75)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[534.75]</data>
+  <data key="d13">[3.75]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 534.75})</data>
+  <data key="d16">('constant', {'value': 3.75})</data>
+</edge>
+<edge source="chr1n-.tar.gz__fanin3" target="individuals_merge">
+  <data key="d2">fan-in</data>
+  <data key="d3">[[4, 4, 4], [4, 4, 4]]</data>
+  <data key="d4">1</data>
+  <data key="d5">[[np.float64(534.75), np.float64(445.75), np.float64(326.25)], [np.float64(577.25), np.float64(554.0), np.float64(486.5)]]</data>
+  <data key="d6">[[np.float64(3.75), np.float64(5.75), np.float64(4.75)], [np.float64(7.25), np.float64(4.75), np.float64(5.75)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[534.75]</data>
+  <data key="d13">[3.75]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 534.75})</data>
+  <data key="d16">('constant', {'value': 3.75})</data>
+</edge>
+<edge source="chr1n-.tar.gz__fanin4" target="individuals_merge">
+  <data key="d2">fan-in</data>
+  <data key="d3">[[4, 4, 4], [4, 4, 4]]</data>
+  <data key="d4">1</data>
+  <data key="d5">[[np.float64(534.75), np.float64(445.75), np.float64(326.25)], [np.float64(577.25), np.float64(554.0), np.float64(486.5)]]</data>
+  <data key="d6">[[np.float64(3.75), np.float64(5.75), np.float64(4.75)], [np.float64(7.25), np.float64(4.75), np.float64(5.75)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[534.75]</data>
+  <data key="d13">[3.75]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 534.75})</data>
+  <data key="d16">('constant', {'value': 3.75})</data>
+</edge>
+<edge source="mutation_overlap__fanout1" target="chr1-.txt.tar.gz">
+  <data key="d2">sequential</data>
+  <data key="d3">1</data>
+  <data key="d4">1</data>
+  <data key="d5">[[np.float64(756.0), np.float64(332.0), np.float64(514.0)], [np.float64(902.5), np.float64(684.5), np.float64(765.5)]]</data>
+  <data key="d6">[[np.float64(4.0), np.float64(8.5), np.float64(4.0)], [np.float64(6.5), np.float64(5.5), np.float64(3.0)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[756.0]</data>
+  <data key="d13">[4.0]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 756.0})</data>
+  <data key="d16">('constant', {'value': 4.0})</data>
+</edge>
+<edge source="mutation_overlap__fanout2" target="chr1-.txt.tar.gz">
+  <data key="d2">sequential</data>
+  <data key="d3">1</data>
+  <data key="d4">1</data>
+  <data key="d5">[[np.float64(756.0), np.float64(332.0), np.float64(514.0)], [np.float64(902.5), np.float64(684.5), np.float64(765.5)]]</data>
+  <data key="d6">[[np.float64(4.0), np.float64(8.5), np.float64(4.0)], [np.float64(6.5), np.float64(5.5), np.float64(3.0)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[756.0]</data>
+  <data key="d13">[4.0]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 756.0})</data>
+  <data key="d16">('constant', {'value': 4.0})</data>
+</edge>
+<edge source="frequency__fanout1" target="chr1-.txt-freq.tar.gz">
+  <data key="d2">sequential</data>
+  <data key="d3">1</data>
+  <data key="d4">1</data>
+  <data key="d5">[[np.float64(637.0), np.float64(697.5), np.float64(786.0)], [np.float64(249.5), np.float64(265.5), np.float64(209.5)]]</data>
+  <data key="d6">[[np.float64(7.5), np.float64(3.0), np.float64(1.0)], [np.float64(5.0), np.float64(5.0), np.float64(4.5)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[637.0]</data>
+  <data key="d13">[7.5]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 637.0})</data>
+  <data key="d16">('constant', {'value': 7.5})</data>
+</edge>
+<edge source="frequency__fanout2" target="chr1-.txt-freq.tar.gz">
+  <data key="d2">sequential</data>
+  <data key="d3">1</data>
+  <data key="d4">1</data>
+  <data key="d5">[[np.float64(637.0), np.float64(697.5), np.float64(786.0)], [np.float64(249.5), np.float64(265.5), np.float64(209.5)]]</data>
+  <data key="d6">[[np.float64(7.5), np.float64(3.0), np.float64(1.0)], [np.float64(5.0), np.float64(5.0), np.float64(4.5)]]</data>
+  <data key="d7">Rule8: Empirical fallback</data>
+  <data key="d8">8</data>
+  <data key="d9">Empirical fallback</data>
+  <data key="d10">0.5</data>
+  <data key="d11">data</data>
+  <data key="d12">[637.0]</data>
+  <data key="d13">[7.5]</data>
+  <data key="d14">[1.0]</data>
+  <data key="d15">('constant', {'value': 637.0})</data>
+  <data key="d16">('constant', {'value': 7.5})</data>
+</edge>
+</graph></graphml>
